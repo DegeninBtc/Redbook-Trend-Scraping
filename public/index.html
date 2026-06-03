@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>星穹铁道小红书爆款榜</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">REDNOTE TREND MONITOR</p>
+          <h1>崩坏：星穹铁道爆款内容榜</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="status-pill" id="sourceStatus">连接中</div>
+          <button class="refresh-button" id="refreshButton" type="button">刷新抓取</button>
+        </div>
+      </header>
+
+      <section class="metrics-grid" aria-label="榜单概览">
+        <div class="metric-block">
+          <span>上榜笔记</span>
+          <strong id="metricTotal">--</strong>
+        </div>
+        <div class="metric-block">
+          <span>总互动</span>
+          <strong id="metricEngagement">--</strong>
+        </div>
+        <div class="metric-block">
+          <span>最高热度</span>
+          <strong id="metricHeat">--</strong>
+        </div>
+        <div class="metric-block">
+          <span>更新时间</span>
+          <strong id="metricUpdated">--</strong>
+        </div>
+      </section>
+
+      <section class="rank-panel">
+        <div class="tabs" role="tablist" aria-label="榜单周期">
+          <button class="tab-button is-active" type="button" data-period="day" role="tab">日榜</button>
+          <button class="tab-button" type="button" data-period="week" role="tab">周榜</button>
+          <button class="tab-button" type="button" data-period="month" role="tab">月榜</button>
+        </div>
+
+        <div class="list-head">
+          <span>内容</span>
+          <span>互动</span>
+          <span>热度</span>
+        </div>
+
+        <div class="ranking-list" id="rankingList" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>暂无真实笔记数据</div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
